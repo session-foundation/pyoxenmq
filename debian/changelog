@@ -1,3 +1,9 @@
+pyoxenmq (1.1.2-1+1) unstable; urgency=medium
+
+  * Rebuild
+
+ -- Jason Rhinelander <jason@session.foundation>  Thu, 17 Dec 2026 21:35:31 -0400
+
 pyoxenmq (1.1.2-1) unstable; urgency=medium
 
   * Add required pkgconf dep
